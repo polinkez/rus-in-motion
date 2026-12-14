@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ru">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f7eedf"><meta name="description" content="Шесть способов передвижения и пути сообщения в Средневековой Руси."><title>Транспорт Средневековой Руси</title><link rel="preload" href="assets/steel.otf" as="font" type="font/otf" crossorigin><link rel="preload" href="assets/pt-sans.ttf" as="font" type="font/ttf" crossorigin><link rel="stylesheet" href="style.css"></head>
+<body>
+<main>
+<section class="hero" id="top" aria-label="Транспорт Средневековой Руси">
+  <img class="hero-gate" src="assets/gate.svg" alt="">
+  <img class="hero-bird" src="assets/bird.svg" alt="">
+  <img class="hero-ship" src="assets/ship.svg" alt="">
+  <div class="hero-reveal" id="heroReveal" aria-hidden="true"></div>
+  <div class="hero-center">
+    <img class="hero-icon" src="assets/boots.svg" alt="">
+    <h1><span>ТРАНСПОРТ</span><span>СРЕДНЕВЕКОВОЙ</span><span>РУСИ</span></h1>
+    <a class="hero-next" href="#walk" aria-label="Начать путешествие"><img src="assets/down.svg" alt=""></a>
+  </div>
+</section>
+<section class="stack" id="transport" aria-label="Виды передвижения"></section>
+<section class="journey" id="journey" aria-label="Настала ваша очередь отправляться в путь. Куда?">
+  <div class="journey-sticky">
+    <img class="journey-branch" src="assets/bird.svg" alt="">
+    <img class="journey-boat" src="assets/ship.svg" alt="">
+    <div class="journey-lead"><h2>Настала ваша очередь<br>отправляться в путь.</h2></div>
+    <div class="journey-question"><h2>Куда?</h2></div>
+  </div>
+</section>
+<section class="map-section" id="routes">
+  <div class="section-one"><h2>ГОРОДА<br>НА&nbsp;ПЕРЕКРЁСТКАХ</h2></div>
+  <div class="map-plate">
+    <div class="map-canvas-wrap"><canvas id="mapCanvas" aria-label="Условная историческая схема путей сообщения"></canvas><div class="map-key"><span><i class="key-water"></i> Водный путь</span><span><i class="key-land"></i> Сухопутный путь</span><span><i class="key-volok"></i> Волок</span></div></div>
+    <div class="route-panel">
+      
+      <div class="route-options" role="group" aria-label="Выбор маршрута"><button data-route="0" class="route-option active">Из варяг в греки</button><button data-route="1" class="route-option">Волжский путь</button><button data-route="2" class="route-option">Новгород — Москва</button></div>
+      <div id="routeInfo" aria-live="polite"></div>
+    </div>
+  </div>
+  <div class="map-notes">
+    <div><span class="eyebrow">( Волоки )</span><p>Волоки соединяли речные бассейны: суда и грузы переносили по суше. Перевалка увеличивала затраты времени и труда, а контроль таких участков имел большое значение для торговли.<sup><a href="#source2">2</a></sup><sup><a href="#source6">6</a></sup></p></div>
+    <div><span class="eyebrow">( Что менялось )</span><p>Деревянные мостовые и мосты облегчали движение по городам. В XV веке ямская система со сменой лошадей сделала официальные поездки более регулярными. Однако пороги, войны, распутица и пошлины по-прежнему затрудняли сообщение.<sup><a href="#source5">5</a></sup><sup><a href="#source7">7</a></sup><sup><a href="#source8">8</a></sup><sup><a href="#source11">11</a></sup></p></div>
+  </div>
+</section>
+<section class="quiz-section" id="quiz">
+  <div class="section-one"><h2>КАКОЙ ТРАНСПОРТ<br>ВАМ ВЫБРАТЬ?</h2></div>
+  <div class="quiz-frame">
+    <div class="quiz-main">
+      <div id="quizProgress" class="quiz-progress" aria-label="Ход теста"></div>
+      <div id="quizContent" aria-live="polite"></div>
+      <div id="quizControls" class="quiz-controls"></div>
+    </div>
+    <div class="quiz-art"><img id="quizArt" src="assets/sign.svg" alt=""></div>
+  </div>
+
+</section>
+<section class="sources-section" id="sources">
+ <div class="section-one"><h2>ИСТОЧНИКИ<br>И ЛИТЕРАТУРА</h2></div>
+ <div class="source-list" id="sourcesList"></div>
+ <div class="art-sources"><div class="art-sources-heading">Живописные иллюстрации</div><div id="artSources"></div></div>
+ <div class="source-end"><a href="#top" class="back-top">В начало <img src="assets/down.svg" alt=""></a></div>
+</section>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
